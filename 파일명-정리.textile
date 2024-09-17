@@ -4,6 +4,8 @@
 * 클래스,타입: PascalCase
 * XML: snake_case
 
+***
+
 * water check: 음수량 체크
 * suger check: 설탕(=음료) 체크
 * progress bar: 위의 것들을 입력하는 인터페이스 관련 네임
