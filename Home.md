@@ -1,3 +1,1 @@
-Welcome to the S2water wiki!
-
-This is Test page.
+S2water 프로젝트 내에서 명명되는 변수 및 클래스 등의 기능과 규칙을 정리한 문서 
